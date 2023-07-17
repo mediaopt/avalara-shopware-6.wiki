@@ -63,11 +63,11 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 
 <p>Click switch-on&nbsp;button on the left. Configure the Plugin in&nbsp;<em>Extensions&nbsp;&gt; My extensions</em>&nbsp;by clicking on &quot;...&quot; and&nbsp;<em>Configuration</em>.</p>
 
-<p><img alt="" src="https://projects.mediaopt.de/system/rich/rich_files/rich_files/000/001/491/original/Screenshot%202022-04-08%20174113.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/d28fbdbf-417e-4a4a-bd13-0d253682b17d)
 
 <p>Fill in your credentials, edit your configuration, enter your&nbsp;origin address and save the Plugin settings.</p>
 
-<p><img alt="" data-rich-file-id="1508" src="/system/rich/rich_files/rich_files/000/001/508/original/Screenshot%202022-05-06%20092552.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/d09207dd-dda5-49d2-8be2-4aa493a3fad1)
 
 <p><strong>Credentials:</strong></p>
 
@@ -82,7 +82,7 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 	<li><strong>Test connection:&nbsp;</strong>Validate your credentials&nbsp;</li>
 </ul>
 
-<p><img alt="" src="https://projects.mediaopt.de/system/rich/rich_files/rich_files/000/001/488/original/Screenshot%202022-04-08%20175839.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/0ef50720-98c7-43cc-95ae-5e55f19e5fd0)
 
 <p><strong>Order status:</strong></p>
 
@@ -93,7 +93,7 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 
 <p>Note that if you wish to have more order statuses (like refund) they must be implemented separately by your developer team, see here: <a href="https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/create-new-order-and-payment-status">https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/create-new-order-and-payment-status</a></p>
 
-<p><img alt="" data-rich-file-id="1509" src="/system/rich/rich_files/rich_files/000/001/509/original/Screenshot%202022-05-06%20092607.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/b95b8247-04c7-44fa-b8ac-4985de49aa34)
 
 <p><strong>Origin address:</strong></p>
 
@@ -127,11 +127,11 @@ To find the correct Taxcode, use Avalara taxcode finder:&nbsp;<a href="http://ta
 
 <p>Or you can type a corresponding tax code either&nbsp;in <strong>Catalogues -&gt; Products -&gt; Product -&gt; Specifications -&gt; Customer fields -&gt; Product Tax Code:</strong></p>
 
-<p><img alt="" data-rich-file-id="1504" src="/system/rich/rich_files/rich_files/000/001/504/original/Screenshot%202022-05-02%20163256.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/16290952-bfb8-40fc-8c47-562cc25d9bd3)
 
 <p>or in <strong>Catalogues -&gt; Categories -&gt; Category -&gt; Custom fields -&gt; Category Tax Code</strong> for Category Tax configuration.</p>
 
-<p><img alt="" data-rich-file-id="1505" src="/system/rich/rich_files/rich_files/000/001/505/original/Screenshot%202022-05-02%20163405.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/a49c6c65-bbb8-4313-a7b1-cde48d1a8a4d)
 
 <p>&nbsp;</p>
 
@@ -140,7 +140,7 @@ To find the correct Taxcode, use Avalara taxcode finder:&nbsp;<a href="http://ta
 <p>Dispatching goods in several ways can also change the taxe rates. So you can insert a Taxcode for shipping:&nbsp;<em>Settings - Shipping - Shipping Method - Custom fields: Shipment Tax Code.</em><br />
 A default value is &quot;<em>FR010000</em>&quot;.</p>
 
-<p><img alt="" src="https://projects.mediaopt.de/system/rich/rich_files/rich_files/000/001/486/original/Screenshot%202022-04-08%20180225.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/f1c81498-3c0d-4b30-ad6f-16eae2b8edca)
 
 <p>&nbsp;</p>
 
@@ -148,7 +148,7 @@ A default value is &quot;<em>FR010000</em>&quot;.</p>
 
 <p>Please note that the correct way to configure net prices in your shop is via customer groups:</p>
 
-<p><img alt="" data-rich-file-id="1682" src="/system/rich/rich_files/rich_files/000/001/682/original/thumbnail_image011.png" /></p>
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/569d2fc8-d5c2-438d-8a13-1bf57e76fb57)
 
 <p>If you desire to have net prices in your shop channel, please select tax display - Net.</p>
 
