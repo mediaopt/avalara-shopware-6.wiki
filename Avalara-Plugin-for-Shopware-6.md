@@ -91,7 +91,7 @@ If you need help while using our plugin, please contact <a href="mailto:support@
 	<li><strong>Refund Status:&nbsp;</strong>which Shopware status would trigger refunding on AvaTax.</li>
 </ul>
 
-<p>Note that if you wish to have more order statuses (like refund) they must be implemented separately by your developer team, see here: <a href="https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/create-new-order-and-payment-status">https://docs.shopware.com/en/shopware-6-en/tutorials-and-faq/create-new-order-and-payment-status</a></p>
+<p>Note that if you wish to have more order statuses (like refund) they must be implemented separately by your developer team.</p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/b95b8247-04c7-44fa-b8ac-4985de49aa34)
 
