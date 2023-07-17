@@ -30,24 +30,24 @@ More information on Avalara:&nbsp;<a href="http://www.avalara.com/">http://www.a
 
 <p>&nbsp;</p>
 
-<p><strong>This manual shows you step by step how to install the plugin to your online shop. Please test the installation and the configuration of the plugin on a test system before installing it on your live shop.</strong></p>
+<p><strong>This manual shows you step by step how to install the plugin to your online shop. Please test the installation and the configuration of the plugin in a test system before installing it in your live shop.</strong></p>
 
 
 
 <h2 id="section1">1. The Plugin</h2>
 
-<p>The Avalara Shopware Plugin enables an easy handling of exporting products to countries like Canada and the USA. The USA is known for an unclear tax system. So Avalara is taking over the accounting of taxes. The Plugin connects your Shopware Shop with Avalara. For each transaction to selected countries, the customers of your shop will get a runtime tax-result for their current order. After an Ordering the data and the tax-result will be transmitted to Avalara and Avalara will report the taxes to the corresponding government.<br />
+<p>The Avalara Shopware Plugin enables an easy handling of exporting products to countries like Canada and the USA. The USA is known for an unclear tax system. So Avalara is taking over the accounting of taxes. The plugin connects your Shopware Shop with Avalara. For each transaction to selected countries, the customers of your shop will get a runtime tax-result for their current order. After an order is placed, the data and the tax-result will be transmitted to Avalara and Avalara will report the taxes to the corresponding government.<br />
 The module offers a multitude of settings to adapt your products to each tax-system.</p>
 
 <h2 id="section2">2. Our Support</h2>
 
-<p>If you have questions concerning your AvaTax Account, pricing,&nbsp;tax calculation, or need help by setting up your Avalara Account please contact&nbsp;Avalara:&nbsp;<a href="https://www.avalara.com/us/en/index.html">https://www.avalara.com/us/en/index.html</a><br />
-If you need help while using our plugin, please contact support@mediaopt.de. Please understand that you&nbsp;will be charged for our support according to our support contract rules, where support includes plugin onboarding and&nbsp;custom updates.&nbsp;</p>
+<p>If you have questions concerning your AvaTax Account, pricing,&nbsp;tax calculation, or need help by setting up your Avalara account please contact&nbsp;Avalara:&nbsp;<a href="https://www.avalara.com/us/en/index.html">https://www.avalara.com/us/en/index.html</a><br />
+If you need help while using our plugin, please contact <a href="mailto:support@mediaopt.de">support@mediaopt.de</a>. Please understand that you&nbsp;will be charged for our support according to our support contract rules, where support includes plugin onboarding and&nbsp;custom updates.&nbsp;</p>
 
 
 <h2 id="section3">3. Plugin Installation</h2>
 
-<p>Before you begin with the installation process, backup your database and your online shop. If you have concerns about installing the Plugin, let this job be done by a professional, or feel free to contact us for help. Please, follow this instruction carefully for an undisturbed use.</p>
+<p>Before you begin with the installation process, backup your database and your online shop. If you have concerns about installing the plugin, let this job be done by a professional, or feel free to contact us for help. Please, follow this instruction carefully for undisturbed use.</p>
 
 <h3 id="subsection1">3.1 Install and Activate via Shopware Admin</h3> 
 
@@ -61,11 +61,11 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 
 <h3 id="subsection2">3.2 Plugin Activation</h3> 
 
-<p>Click switch-on&nbsp;button on the left. Configure the Plugin in&nbsp;<em>Extensions&nbsp;&gt; My extensions</em>&nbsp;by clicking on &quot;...&quot; and&nbsp;<em>Configuration</em>.</p>
+<p>Click switch-on&nbsp;button on the left. Configure the plugin in&nbsp;<em>Extensions&nbsp;&gt; My extensions</em>&nbsp;by clicking on &quot;...&quot; and&nbsp;<em>Configuration</em>.</p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/d28fbdbf-417e-4a4a-bd13-0d253682b17d)
 
-<p>Fill in your credentials, edit your configuration, enter your&nbsp;origin address and save the Plugin settings.</p>
+<p>Fill in your credentials, edit your configuration, enter your&nbsp;origin address and save the plugin settings.</p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/d09207dd-dda5-49d2-8be2-4aa493a3fad1)
 
@@ -76,7 +76,7 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 	<li><strong>Account number:</strong>&nbsp;Fill in an account name for your Avalara account</li>
 	<li><strong>License key:</strong>&nbsp;Fill in a passwort for your Avalara account</li>
 	<li><strong>Company code:</strong>&nbsp;Fill in a company code you used in the Avalara admin console</li>
-	<li><strong>Tax caluclation mode:&nbsp;</strong>USA / USA &amp; Canada / No validation</li>
+	<li><strong>Tax calculation mode:&nbsp;</strong>USA / USA &amp; Canada / No validation</li>
 	<li><strong>Send get tax only:&nbsp;</strong>Only taxes are fetched, but no other calls (commits, etc.) are being made</li>
 	<li><strong>Address Validation</strong>: Yes / No</li>
 	<li><strong>Test connection:&nbsp;</strong>Validate your credentials&nbsp;</li>
@@ -97,7 +97,7 @@ If you need help while using our plugin, please contact support@mediaopt.de. Ple
 
 <p><strong>Origin address:</strong></p>
 
-<p>Fill in your business address data of your concern. Note: if you have a warehouse plugin, then for each article you can specify own origin address that would be used by our Avalara plugin. Wenn not specified, the one in the Avalara configuration will be used.&nbsp;</p>
+<p>Fill in your business address data of your concern. Note: if you have a warehouse plugin, then for each article you can specify own origin address that would be used by our Avalara plugin. When not specified, the one in the Avalara configuration will be used.&nbsp;</p>
 
 <p><strong>Check address</strong>: check the validity of the origin address</p>
 
@@ -125,11 +125,11 @@ To find the correct Taxcode, use Avalara taxcode finder:&nbsp;<a href="http://ta
 
 <p>You can upload your articles database to AvaTax with the Avalara taxcodes assigned to the Shopware Product-ID, this ID will be sent by the plug-in when requesting Avalara tax calculation.</p>
 
-<p>Or you can type a corresponding tax code either&nbsp;in <strong>Catalogues -&gt; Products -&gt; Product -&gt; Specifications -&gt; Customer fields -&gt; Product Tax Code:</strong></p>
+<p>Or you can type a corresponding tax code either&nbsp;in <strong>Catalogues &#8594; Products &#8594; Product &#8594; Specifications &#8594; Customer fields &#8594; Product Tax Code:</strong></p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/16290952-bfb8-40fc-8c47-562cc25d9bd3)
 
-<p>or in <strong>Catalogues -&gt; Categories -&gt; Category -&gt; Custom fields -&gt; Category Tax Code</strong> for Category Tax configuration.</p>
+<p>or in <strong>Catalogues &#8594; Categories &#8594; Category &#8594; Custom fields &#8594; Category Tax Code</strong> for Category Tax configuration.</p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/a49c6c65-bbb8-4313-a7b1-cde48d1a8a4d)
 
@@ -164,15 +164,15 @@ Please always check you customer group tax configuration if you have questions t
 
 <h2 id="section5">5. After Sale Features</h2>
 
-<p><b>Please note:&nbsp;</b>the tax will not be recalculated after adding a new address in the administration. So if you need to change an address of some client, cancel the order first, and ask the client to make it anew.&nbsp;</p>
+<p><b>Please note:&nbsp;</b>the tax will not be recalculated after adding a new address in the administration. So if you need to change the address of a client, cancel the order first, and ask the client to order again.&nbsp;</p>
 
-<p>To handle committing, cancelation or changing an order, the Avalara Plugin offers following features:</p>
+<p>To handle committing, cancellation or changing an order, the Avalara Plugin offers following features:</p>
 
-<h3 id="subsection8">5.1 Order committing</h3> 
+<h3 id="subsection8">5.1 Order Committing</h3> 
 
-<p>Happens automatically, once you submit order.&nbsp;</p>
+<p>Happens automatically, once you submit an order.&nbsp;</p>
 
-<p>Note that unless there is a positive answer from Avalara, the order will not be commited. It does not apply to the orders where the AvaTax calculation was not triggered.</p>
+<p>Note that unless there is a positive answer from Avalara, the order will not be committed. It does not apply to the orders where the AvaTax calculation was not triggered.</p>
 
 <h3 id="subsection9">5.2 Order Cancellation</h3> 
 
@@ -180,4 +180,4 @@ Please always check you customer group tax configuration if you have questions t
 
 <h3 id="subsection10">5.3 Refunds</h3> 
 
-<p>If you change an order status to the one specified in the Avalara Configuration for &quot;Refund&quot; operation, refunding will be triggered.me</p>
+<p>If you change an order status to the one specified in the Avalara Configuration for &quot;Refund&quot; operation, refunding will be triggered.</p>
