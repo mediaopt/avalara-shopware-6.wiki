@@ -67,7 +67,7 @@ If you need help while using our plugin, please contact <a href="mailto:support@
 
 <p>Fill in your credentials, edit your configuration, enter your&nbsp;origin address and save the plugin settings.</p>
 
-![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/d09207dd-dda5-49d2-8be2-4aa493a3fad1)
+![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/70fa8ca7-3cfe-47d9-85be-f559f75eadf1)
 
 <p><strong>Credentials:</strong></p>
 
@@ -78,7 +78,8 @@ If you need help while using our plugin, please contact <a href="mailto:support@
 	<li><strong>Company code:</strong>&nbsp;Fill in a company code you used in the Avalara admin console</li>
 	<li><strong>Tax calculation mode:&nbsp;</strong>USA / USA &amp; Canada / No validation</li>
 	<li><strong>Send get tax only:&nbsp;</strong>Only taxes are fetched, but no other calls (commits, etc.) are being made</li>
-	<li><strong>Address Validation</strong>: Yes / No</li>
+	<li><strong>Address validation</strong>: Yes / No</li>
+        <li><strong>Block cart if AvaTax is not available</strong> (This blocks the customer's shopping cart when the Avalara tax calculation is not possible): Yes / No</li>
 	<li><strong>Test connection:&nbsp;</strong>Validate your credentials&nbsp;</li>
 </ul>
 
