@@ -127,7 +127,7 @@ To find the correct Taxcode, use Avalara taxcode finder:&nbsp;<a href="http://ta
 
 <h3 id="subsection5">4.2 Shipping Taxcode and Other Options</h3> 
 
-<p>Dispatching goods in several ways can also change the taxe rates. So you can insert a Taxcode for shipping:&nbsp;<em>Settings - Shipping - Shipping Method - Custom fields: Shipment Tax Code.</em><br />
+<p>Dispatching goods in several ways can also change the taxe rates. So you can insert a Taxcode for shipping:&nbsp;<em>Settings - Shipping - Shipping Method - Custom fields: Entity Code.</em><br />
 A default value is &quot;<em>FR010000</em>&quot;.</p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/f1c81498-3c0d-4b30-ad6f-16eae2b8edca)
