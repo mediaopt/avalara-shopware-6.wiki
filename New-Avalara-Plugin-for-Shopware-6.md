@@ -115,7 +115,7 @@ To find the correct Taxcode, use Avalara taxcode finder:&nbsp;<a href="http://ta
 
 <p>You can upload your articles database to AvaTax with the Avalara taxcodes assigned to the Shopware Product-ID, this ID will be sent by the plug-in when requesting Avalara tax calculation.</p>
 
-<p>Or you can type a corresponding tax code either&nbsp;in <strong>Catalogues &#8594; Products &#8594; Product &#8594; Specifications &#8594; Customer fields &#8594; Product Tax Code:</strong></p>
+<p>Or you can type a corresponding tax code either&nbsp;in <strong>Catalogues &#8594; Products &#8594; Product &#8594; Specifications &#8594; Custom fields &#8594; Entity Code:</strong></p>
 
 ![image](https://github.com/mediaopt/avalara-shopware-6/assets/138779501/16290952-bfb8-40fc-8c47-562cc25d9bd3)
 
